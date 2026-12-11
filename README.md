@@ -1,6 +1,6 @@
 # ViralMachine-Download
 Download oficial do software ViralMachine.
-# ⚡ ViralMachine PRO Suite v6.0
+# ⚡ ViralMachine PRO Suite v6.5
 
 Software desktop para **Windows (64-bit)** desenvolvido para criadores de conteúdo e afiliados automatizarem a produção de vídeos verticais (9:16) de produtos do Mercado Livre e a conversão automática de links de afiliado.
 
