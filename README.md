@@ -16,7 +16,7 @@ Software desktop para **Windows (64-bit)** desenvolvido para criadores de conte�
 
 ## ⬇️ Download Direto (Windows 10/11 - 64 bits)
 
-👉 **[CLIQUE AQUI PARA BAIXAR O VIRALMACHINE PRO v6.0 (.ZIP)]([https://github.com/SEU_USUARIO/ViralMachine-PRO/releases/download/v6.0/ViralMachine.zip](https://github.com/LucasG-Rodrigues/ViralMachine-Download/releases/download/v6.0/ViralMachine.zip))**
+👉 **[CLIQUE AQUI PARA BAIXAR O VIRALMACHINE PRO v6.5 (.EXE)](https://github.com/LucasG-Rodrigues/ViralMachine-Download/releases/download/v6.0/ViralMachine_Setup_6.5.0.exe))**
 
 Se não funcionar, acesse a aba RELEASES no menu lateral direito e clique no arquivo ViralMachine.zip 👉
 ### 🔐 Ativação e Suporte
